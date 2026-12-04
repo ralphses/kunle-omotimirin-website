@@ -1,4 +1,4 @@
-<x-app-layout >
+<x-app-layout :homepage="true">
     <x-slot name="hero">
         <x-home-hero />
     </x-slot>

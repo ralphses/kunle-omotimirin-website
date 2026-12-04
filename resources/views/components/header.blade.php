@@ -1,11 +1,19 @@
-<div class="legal_situation position-relative">
+@props(['homepage' => false, 'branded' => false])
+
+<div class="legal_situation position-relative {{ $branded ? 'ko-branded-shell' : '' }}">
     <header class="header">
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light p-0">
                 <a class="navbar-brand" href="{{ route('home') }}">
-                    <figure class="logo mb-0" style="width: 110px; height: auto;">
-                        <img src="{{ asset('assets/images/ko_logo.png') }}" alt="Kunle Omotimirin & Company Logo" class="img-fluid">
+                    <figure class="logo mb-0">
+                        <img src="{{ asset($branded ? 'assets/images/ko-homepage/ko-approved-transparent.png' : 'assets/images/ko_logo.png') }}" alt="Kunle Omotimirin & Company Logo" class="img-fluid">
                     </figure>
+                    @if ($branded)
+                        <span class="ko-home-wordmark">
+                            <strong>KUNLE OMOTIMIRIN &amp; COMPANY</strong>
+                            <small>A MEMBER OF MERCYVILLE LAW OFFICES</small>
+                        </span>
+                    @endif
                 </a>
                 <button class="navbar-toggler collapsed" type="button" data-toggle="collapse"
                     data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
@@ -22,7 +30,7 @@
                         <li class="nav-item {{ request()->routeIs('about') ? 'active' : '' }}">
                             <a class="nav-link" href="{{ route('about') }}">About</a>
                         </li>
-                        <li class="nav-item {{ request()->routeIs('team') ? 'active' : '' }}">
+                        <li class="nav-item {{ request()->routeIs('team', 'team.alias', 'team.show') ? 'active' : '' }}">
                             <a class="nav-link" href="{{ route('team') }}">Team</a>
                         </li>
                         

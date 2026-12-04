@@ -1,0 +1,32 @@
+/* Scoped starter; map classes to existing components, do not blindly override site-wide styles. */
+.ko-home { --ko-green:#064537; --ko-dark:#032d26; --ko-gold:#c39432; --ko-gold-text:#916611; --ko-cream:#faf7f1; --ko-ink:#17201d; --ko-muted:#48504d; --ko-icon:#eaf0df; --ko-serif:Georgia,'Times New Roman',serif; --ko-sans:system-ui,sans-serif; color:var(--ko-ink); font-family:var(--ko-sans); }
+.ko-home *, .ko-home *::before,.ko-home *::after {box-sizing:border-box}
+.ko-home .ko-container{max-width:1440px;margin-inline:auto;padding-inline:clamp(20px,5vw,80px)}
+.ko-home .ko-section{padding-block:clamp(48px,6vw,96px)}
+.ko-home .ko-heading{font-family:var(--ko-serif);font-size:clamp(32px,4vw,60px);line-height:1.12;letter-spacing:-.025em;margin:0 0 24px}
+.ko-home .ko-heading em{color:var(--ko-green);font-weight:inherit}
+.ko-home .ko-eyebrow{display:flex;align-items:center;gap:14px;letter-spacing:.16em;text-transform:uppercase;font-size:14px;font-weight:650;margin-bottom:20px}
+.ko-home .ko-eyebrow::before{content:'';width:42px;height:3px;background:var(--ko-gold);border-radius:3px}
+.ko-home .ko-copy{font-size:clamp(16px,1.4vw,20px);line-height:1.6;color:var(--ko-muted)}
+.ko-home .ko-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,4vw,64px)}
+.ko-home .ko-hero{background:var(--ko-cream);position:relative;overflow:hidden}
+.ko-home .ko-hero .ko-heading{font-size:clamp(38px,4.8vw,72px)}
+.ko-home .ko-scene{display:block;width:100%;height:auto;object-fit:cover;border-radius:28px}
+.ko-home .ko-button{display:inline-flex;justify-content:center;align-items:center;gap:20px;min-height:48px;padding:16px 30px;border-radius:999px;background:var(--ko-green);color:#fff;border:1px solid var(--ko-gold);box-shadow:0 4px 0 var(--ko-gold);font-weight:650;text-decoration:none}
+.ko-home .ko-button:hover{background:var(--ko-dark)}
+.ko-home :is(button,a):focus-visible{outline:3px solid var(--ko-gold-text);outline-offset:4px}
+.ko-home .ko-practice{background:var(--ko-cream)}
+.ko-home .ko-practice-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ko-home .ko-practice-card{padding:28px;background:#fff;border-radius:24px;border-bottom:5px solid var(--ko-gold);box-shadow:0 10px 22px #17201d10;line-height:1.55}
+.ko-home .ko-practice-card.is-featured{background:var(--ko-green);color:white}
+.ko-home .ko-icon{width:58px;height:58px;padding:13px;display:grid;place-items:center;border-radius:16px;background:var(--ko-icon);color:var(--ko-green);flex:none}
+.ko-home .ko-icon svg{width:100%;height:100%}
+.ko-home .ko-card-head,.ko-home .ko-feature{display:flex;align-items:center;gap:18px}
+.ko-home .ko-faq-row{border:1px solid #dedbd4;border-radius:16px;overflow:hidden;margin-block:14px;background:#fff}
+.ko-home .ko-faq-trigger{width:100%;display:flex;align-items:center;gap:16px;text-align:left;padding:16px;min-height:60px;border:0;background:transparent;color:var(--ko-ink);font:inherit;font-weight:650;cursor:pointer}
+.ko-home .ko-faq-trigger[aria-expanded=true]{background:var(--ko-green);color:white}
+.ko-home .ko-faq-answer{padding:16px 24px;line-height:1.6}
+.ko-home .ko-faq-answer[hidden]{display:none}
+@media(max-width:1024px){.ko-home .ko-practice-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:767px){.ko-home .ko-split,.ko-home .ko-practice-grid{grid-template-columns:minmax(0,1fr)}.ko-home .ko-practice-card{padding:22px}.ko-home .ko-button{max-width:100%}.ko-home .ko-scene{border-radius:18px}}
+@media(prefers-reduced-motion:reduce){.ko-home *, .ko-home *::before,.ko-home *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

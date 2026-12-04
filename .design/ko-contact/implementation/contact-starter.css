@@ -1,0 +1,22 @@
+/* Scope to existing contact page root; adapt class names to framework. */
+.ko-contact{--green:#003622;--gold:#d99b16;--cream:#faf5ef;--ink:#18232b;color:var(--ink)}
+.ko-contact .contact-section{position:relative;isolation:isolate;background:var(--cream);padding:clamp(40px,5vw,80px) clamp(16px,5vw,76px);overflow:hidden}
+.ko-contact .contact-section:before,.ko-contact .contact-section:after{content:"";position:absolute;z-index:-1;pointer-events:none;background-repeat:no-repeat;background-size:contain;top:0}
+.ko-contact .contact-section:before{left:0;width:20%;height:250px;background-image:url('../assets/decor/corner.svg')}
+.ko-contact .contact-section:after{right:0;width:28%;height:700px;background-image:url('../assets/decor/columns.svg');opacity:.65}
+.ko-contact .section-heading{text-align:center;color:var(--green);font-size:clamp(34px,4.5vw,72px);line-height:1.12;margin:0 auto 24px}
+.ko-contact .section-heading em{color:var(--gold);position:relative;display:inline-block}
+.ko-contact .section-heading em:after{content:"";display:block;height:18px;background:url('../assets/decor/underline.svg') center/100% 100% no-repeat}
+.ko-contact .contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:1280px;margin:48px auto 0}
+.ko-contact .contact-card,.ko-contact .office-panel,.ko-contact .map-card{border:1px solid var(--gold);border-radius:32px;background:var(--cream);box-shadow:0 4px 0 var(--gold),0 12px 24px #49350f14;overflow:hidden}
+.ko-contact .contact-card{padding:24px;text-align:center;min-height:250px;overflow-wrap:anywhere}
+.ko-contact .contact-card.featured,.ko-contact .office-panel header{background:var(--green);color:white}
+.ko-contact .office-panel{max-width:1280px;margin:40px auto 0;text-align:center}.ko-contact .office-panel header{padding:20px}.ko-contact .office-panel .office-body{padding:24px}
+.ko-contact .contact-form{max-width:1190px;margin:56px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.ko-contact .field{position:relative;min-width:0}.ko-contact .field svg{position:absolute;left:24px;top:24px;width:28px;height:28px;color:var(--green);pointer-events:none}
+.ko-contact input,.ko-contact textarea{box-sizing:border-box;width:100%;font:inherit;color:var(--ink);background:#fffaf6;border:1px solid #dfc9b0;border-radius:24px;padding:22px 24px 22px 68px;min-height:76px;box-shadow:0 8px 16px #49350f0c}
+.ko-contact textarea{min-height:168px;resize:vertical}.ko-contact .full-width{grid-column:1/-1}.ko-contact .submit-row{text-align:center;grid-column:1/-1}
+.ko-contact .send-button{border:0;border-radius:999px;background:linear-gradient(#ffe18b,#e9a318);color:var(--green);font:inherit;font-weight:700;padding:20px 48px;min-height:48px;cursor:pointer}
+.ko-contact :focus-visible{outline:3px solid #a66b00;outline-offset:3px}
+.ko-contact .map-card{max-width:1390px;margin:48px auto 0;padding:34px;display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:36px}.ko-contact .map-card iframe{width:100%;height:465px;border:0;border-radius:20px}.ko-contact .map-link{display:inline-flex;background:var(--green);color:white;padding:16px 24px;border-radius:24px}
+@media(max-width:767px){.ko-contact .contact-grid,.ko-contact .contact-form,.ko-contact .map-card{grid-template-columns:1fr;gap:20px}.ko-contact .map-card{padding:16px}.ko-contact .map-card iframe{height:320px}.ko-contact .contact-section:after{opacity:.15}.ko-contact .send-button{max-width:100%}}

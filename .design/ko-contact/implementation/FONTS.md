@@ -1,0 +1,1 @@
+Reuse exact existing homepage/About/Team font declarations and loaded weights. If absent, proposed heading Playfair Display (regular/bold/italic), body DM Sans (400–700), fallback Georgia and system sans. Exact generated font identity is unknown. No font binaries bundled. Use existing licensed local fonts or approved acquisition; do not silently change global typography.

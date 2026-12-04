@@ -1,0 +1,13 @@
+# Acceptance checklist
+- [ ] Repository analyzed; existing stack retained; baseline git changes preserved.
+- [ ] Exact before/after text inventory compared, including hidden FAQ answers, phone, all links, footer and other sections. No new mockup-only text.
+- [ ] Hero matches reference composition, photo, palette, curves and typography; document deviations required by content preservation.
+- [ ] About has no top/bottom ribbons and uses exact three bullet entries.
+- [ ] Expertise six cards preserve exact titles and descriptions; responsive equal rows and no clipping.
+- [ ] FAQ all four existing questions/answers preserved; accordion accessible and functional; proposed design flagged for review.
+- [ ] Approved logo used; transparent edge artifact check at actual header size on light/dark surfaces.
+- [ ] Original navigation/CTA/tel/forms/analytics/SEO unchanged; browser console clean.
+- [ ] Capture before/after at 1536, 1440, 1024, 768, 390, 320 CSS px widths; compare desktop to reference scaled proportionally, and verify mobile manually.
+- [ ] Test keyboard navigation, focus, menu and accordion; no overflow, accessible contrast, reduced motion, image loading.
+- [ ] Run repository build, lint and tests; report actual commands/results. No invented pass status.
+- [ ] Record asset mapping, changed files, screenshot locations, visual deviations and any outstanding approvals. Obtain review before deployment.

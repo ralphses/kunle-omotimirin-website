@@ -1,0 +1,1 @@
+SVG icons and decorative vectors are original approximations of generated artwork, not extracted layered assets. Logo files reused from prior Team pack, fallback only. Use existing approved logo and fonts. Map imagery is not an asset: use live provider embed. No photographs required for selected designs. Reference PNGs are for comparison only.

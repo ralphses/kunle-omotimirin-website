@@ -1,0 +1,11 @@
+# Acceptance checklist
+- [ ] Repository discovery and baseline copy/screenshots recorded.
+- [ ] /contact renders three sections in order; shared navbar/footer/logo unchanged; other routes unchanged.
+- [ ] Exact original strings, phone/email/address, form fields and link destinations preserved; mockup-only copy additions explicitly approved or omitted and reported.
+- [ ] Desktop comparison against each generated PNG; document differences in typography, colors, spacing, icons and decoration.
+- [ ] Latest cream no-photo form used; no screenshot as UI.
+- [ ] Form validates, submits original payload via original integration; pending, success, failure and duplicate-submit behavior verified safely; no sensitive logging.
+- [ ] Live map shows existing Lagos destination; external link works; attribution and controls intact; fallback available.
+- [ ] Keyboard navigation, accessible names, focus, contrast and status announcements verified.
+- [ ] 1536/1280/768/390/320 widths checked; no overflow or clipped content.
+- [ ] Existing lint/test/build run; report failures honestly and include before/after screenshots, copy diff and changed files.

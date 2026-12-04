@@ -1,5 +1,7 @@
 @props([
     'displayConsult' => 'true',
+    'homepage' => false,
+    'branded' => false,
 ])
 
 <!-- Footer -->
@@ -31,8 +33,8 @@
                 <div class="col-xl-4 col-lg-4 col-md-12 col-sm-12 col-12">
                     <div class="logo-content">
                         <a href="{{ url('/') }}" class="footer-logo">
-                            <figure class="logo mb-0" style="width: 110px; height: auto;">
-                                <img src="{{ asset('assets/images/ko_logo.png') }}"
+                            <figure class="logo mb-0">
+                                <img src="{{ asset($branded ? 'assets/images/ko-homepage/ko-approved-transparent.png' : 'assets/images/ko_logo.png') }}"
                                     alt="Kunle Omotimirin & Company Logo" class="img-fluid">
                             </figure>
                         </a>
@@ -118,8 +120,8 @@
                             </li>
                             <li class="text">
                                 <i class="fa-solid fa-envelope"></i>
-                                <a href="mailto:info@kunleomotimirin.com" class="text-decoration-none">
-                                    info@kunleomotimirin.com
+                                <a href="mailto:info@kunleomotimirinlawoffice.com" class="text-decoration-none">
+                                    info@kunleomotimirinlawoffice.com
                                 </a>
                             </li>
                             <li class="text">
@@ -145,9 +147,10 @@
 
 <!-- PRE LOADER -->
 <div class="loader-mask">
-    <div class="loader">
-        <div></div>
-        <div></div>
+    <div class="loader ko-loader" aria-hidden="true">
+        <div class="ko-loader-mark">
+            <img src="{{ asset($branded ? 'assets/images/ko-homepage/ko-approved-transparent.png' : 'assets/images/ko_logo.png') }}" alt="">
+        </div>
     </div>
 </div>
 <!-- Latest compiled JavaScript -->

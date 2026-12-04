@@ -1,3 +1,5 @@
+@props(['homepage' => false, 'about' => false, 'team' => false, 'teamDetail' => false, 'contact' => false])
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
@@ -31,6 +33,19 @@
     <link href="{{ asset('assets/css/responsive.css') }}" rel="stylesheet" type="text/css">
     <link href="{{ asset('assets/css/owl.carousel.min.css') }}" rel="stylesheet" type="text/css">
     <link href="{{ asset('assets/css/owl.theme.default.min.css') }}" rel="stylesheet" type="text/css">
+    <link href="{{ asset('assets/css/homepage.css') }}" rel="stylesheet" type="text/css">
+    @if ($about)
+        <link href="{{ asset('assets/css/about.css') }}" rel="stylesheet" type="text/css">
+    @endif
+    @if ($team)
+        <link href="{{ asset('assets/css/team.css') }}" rel="stylesheet" type="text/css">
+    @endif
+    @if ($teamDetail)
+        <link href="{{ asset('assets/css/team-detail.css') }}" rel="stylesheet" type="text/css">
+    @endif
+    @if ($contact)
+        <link href="{{ asset('assets/css/contact.css') }}" rel="stylesheet" type="text/css">
+    @endif
 
     <!-- JS (if really needed in head) -->
     <script src="{{ asset('assets/js/bootstrap.min.js') }}" defer></script>

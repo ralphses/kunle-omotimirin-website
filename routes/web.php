@@ -23,6 +23,7 @@ Route::get('/contact', function () {
 })->name('contact');
 
 Route::get('/teams', [TeamController::class, 'index'])->name('team');
+Route::get('/team', [TeamController::class, 'index'])->name('team.alias');
 Route::get('/teams/{id}', [TeamController::class, 'show'])->name('team.show');
 Route::post('/contact', [ContactController::class, 'submit'])->name('contact.submit');
 

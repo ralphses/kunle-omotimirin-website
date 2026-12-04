@@ -3,6 +3,7 @@
     description="Meet the legal experts at Kunle Omotimirin & Company, including partners, associates, and counsels, and learn about their areas of specialization and professional experience."
     keywords="law firm team, legal experts, partners, associates, counsels, corporate law, litigation, property law"
     displayConsult="false"
+    :team="true"
 >
     <x-team :teamMembers="$teamMembers" />
 
