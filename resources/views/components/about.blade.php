@@ -21,7 +21,7 @@
                 <div class="ko-about-location-copy">
                     <span class="ko-about-icon-tile"><img src="{{ asset('assets/icons/ko-about/location.svg') }}" alt="" aria-hidden="true"></span>
                     <div>
-                        <p>Our headquarter is situated at 7, Toyan Street, Obalende, South West Ikoyi, Lagos., within the Central Business District (CBD) of Lagos Island, Lagos State.</p>
+                        <p>Our headquarter is situated at 7, Toyan Street, Off St. Gregory College Road, Obalende, Ikoyi, Lagos, within the Central Business District (CBD) of Lagos Island, Lagos State.</p>
                         <p>This prime location provides convenient access to the courts, Lagos Island, Ikoyi, and the Lekki Peninsula, which are characterized by a rich tapestry of multinational business interests, including various government agencies, banks, insurance firms, energy corporations, construction and civil engineering enterprises, telecommunications companies, and oil and gas firms, among others.</p>
                     </div>
                 </div>

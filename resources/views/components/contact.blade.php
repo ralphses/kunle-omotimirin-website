@@ -4,7 +4,7 @@
             <h1 class="section-heading" id="contact-heading">Our Contact <em>Information</em></h1>
             <p class="contact-intro">We are readily available to provide professional legal services and expert guidance. You may reach us through any of our offices below.</p>
             <div class="contact-grid">
-                <article class="contact-card"><div class="contact-icon-tile"><img src="{{ asset('assets/icons/ko-contact/pin.svg') }}" alt="" aria-hidden="true"></div><h2>Main Office (Lagos)</h2><p>7, Toyan Street, Off St. Gregory College Road, Obalende, Lagos.</p></article>
+                <article class="contact-card"><div class="contact-icon-tile"><img src="{{ asset('assets/icons/ko-contact/pin.svg') }}" alt="" aria-hidden="true"></div><h2>Main Office (Lagos)</h2><p>7, Toyan Street, Off St. Gregory College Road, Obalende, Ikoyi, Lagos.</p></article>
                 <article class="contact-card featured"><div class="contact-icon-tile"><img src="{{ asset('assets/icons/ko-contact/phone.svg') }}" alt="" aria-hidden="true"></div><h2>Phone Numbers</h2><p><a href="tel:08074445533">0807 444 5533</a><br><a href="tel:07041118879">0704 111 8879</a></p></article>
                 <article class="contact-card"><div class="contact-icon-tile"><img src="{{ asset('assets/icons/ko-contact/mail.svg') }}" alt="" aria-hidden="true"></div><h2>Email Address</h2><p><a href="mailto:info@kunleomotimirinlawoffice.com">info@kunleomotimirinlawoffice.com</a></p></article>
             </div>

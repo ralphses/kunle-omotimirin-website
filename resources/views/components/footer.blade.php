@@ -148,9 +148,7 @@
 <!-- PRE LOADER -->
 <div class="loader-mask">
     <div class="loader ko-loader" aria-hidden="true">
-        <div class="ko-loader-mark">
-            <img src="{{ asset($branded ? 'assets/images/ko-homepage/ko-approved-transparent.png' : 'assets/images/ko_logo.png') }}" alt="">
-        </div>
+        <div class="ko-loader-spinner"></div>
     </div>
 </div>
 <!-- Latest compiled JavaScript -->
